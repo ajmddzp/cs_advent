@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cs2-lineup-voice-assistant"
+version = "0.1.0"
+description = "Local voice-classification assistant for CS2 utility lineups"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "PyQt6>=6.7,<6.8",
+  "PyYAML>=6.0,<7",
+  "numpy>=2.0,<3",
+  "scipy>=1.14,<2",
+  "sounddevice>=0.5,<1",
+  "soundfile>=0.13,<1",
+  "pynput>=1.7,<2",
+  "torch==2.11.0",
+  "torchaudio==2.11.0",
+  "transformers>=4.48,<5",
+  "safetensors>=0.5,<1",
+]
+
+[project.scripts]
+cs-advent = "cs_advent.app:main"
+cs-advent-preflight = "cs_advent.ml.preflight:main"
+cs-advent-train = "cs_advent.ml.training:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

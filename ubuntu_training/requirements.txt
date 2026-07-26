@@ -1,0 +1,7 @@
+# PyTorch 请由服务器现有的 conda/CUDA 环境提供，避免 requirements 覆盖 CUDA 构建。
+transformers>=4.48,<5
+safetensors>=0.5,<1
+numpy>=1.26,<3
+scipy>=1.12,<2
+soundfile>=0.12,<1
+tqdm>=4.66,<5

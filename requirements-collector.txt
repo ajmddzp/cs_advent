@@ -1,0 +1,6 @@
+PyQt6>=6.7,<6.8
+PyYAML>=6.0,<7
+numpy>=2.0,<3
+scipy>=1.14,<2
+sounddevice>=0.5,<1
+soundfile>=0.13,<1

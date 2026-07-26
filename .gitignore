@@ -1,0 +1,49 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local datasets and generated application state.
+local_dataset/
+audio_dataset/
+runtime_data/
+model_artifacts/
+collector_exports/
+collector_imports/
+exports/
+
+# Standalone trainer runtime data and outputs (keep trainer source/config).
+ubuntu_training/data/
+ubuntu_training/output/
+ubuntu_training/outputs/
+ubuntu_training/checkpoints/
+ubuntu_training/logs/
+ubuntu_training/.cache/
+
+# Models, recordings, and transfer archives must never be committed.
+*.wav
+*.flac
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.zip
+
+# Build and packaging outputs.
+build/
+dist/
+*.spec
+
+# Secrets, local tools, and OS/editor metadata.
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

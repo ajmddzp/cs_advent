@@ -1,0 +1,16 @@
+model_name: TencentGameMate/chinese-wav2vec2-base
+model_revision: 3991242c806928916fff4a8c0e4f76acf661b743
+sample_rate: 16000
+max_duration_seconds: 3.0
+dropout: 0.15
+minimum_recordings_per_class: 20
+minimum_sessions_per_class: 2
+validation_ratio: 0.2
+freeze_feature_encoder: true
+freeze_transformer: true
+unfreeze_last_n_layers: 0
+batch_size: 8
+learning_rate: 0.0003
+weight_decay: 0.01
+epochs: 30
+random_seed: 20260726
